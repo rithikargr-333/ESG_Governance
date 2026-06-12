@@ -1,0 +1,5 @@
+Esg 
+streamlit
+pandas
+plotly
+numpy
